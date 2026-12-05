@@ -20,6 +20,13 @@ on:
     - cron: '36 3 * * 4'
 
 jobs:
+  hello-world:
+    name: Hello World
+    runs-on: ubuntu-latest
+    steps:
+    - name: Print hello-world
+      run: echo "hello-world"
+
   analyze:
     name: Analyze (${{ matrix.language }})
     # Runner size impacts CodeQL analysis time. To learn more, please see:
